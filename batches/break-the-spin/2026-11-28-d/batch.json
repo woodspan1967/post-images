@@ -1,0 +1,38 @@
+{
+  "title": "Break The Spin · Nov 28-D (AR-15 article and Mamdani text post)",
+  "bucket": "Break The Spin",
+  "story_bucket": "",
+  "subtitle": "2 posts, approved by Scott: AR-15 article (Gallenson gun-shop photo, CC BY 4.0) and Mamdani text post (black-background text, plus image fallback).",
+  "posts": [
+    {
+      "id": "bts-20261128d-01",
+      "kind": "image",
+      "template": "t4_ggl full-bleed, Gallenson AR-15 rack, no circle inset",
+      "theme": "Supreme Court will hear challenges to AR-15 bans on Dec. 2; Trump DOJ says the bans are unconstitutional",
+      "quote": "The Supreme Court Could Decide If States Can Ban The Rifle 22 Million Americans Own.",
+      "alt": "Photo of a wall of AR-15-style rifles on wooden racks in a gun shop. Headline text at the bottom: The Supreme Court Could Decide If States Can Ban The Rifle 22 Million Americans Own. Break The Spin logo top left. Photo credit: Michael McConville, CC BY 4.0.",
+      "caption": "On Dec. 2, the Supreme Court hears the biggest Second Amendment case in years. The issue is simple. Can a state or county make it a crime to own the most popular rifle in America?\n\nTwo cases are on the schedule. Grant v. Higgins challenges Connecticut's ban. Khaya v. Cook County, which used to be called Viramontes, challenges the ban in Cook County, Illinois. The justices combined them for one hour.\n\nThe Trump Justice Department filed a brief siding with the gun owners. Solicitor General D. John Sauer signed it, and his office has permission to take part in the argument. The brief says: \"Millions of Americans exercise that right by owning an AR-15 rifle, which is 'the most popular rifle in the country.' Yet the State of Connecticut and Cook County, Illinois, have made the possession of AR-15s a crime.\"\n\nThe brief goes on: \"Those bans are unconstitutional.\" It adds that AR-15s are legal at the federal level and in 40 states, and that \"the overwhelming majority of AR-15 owners possess those rifles for the lawful purposes to which they are adapted, such as self-defense in the home, hunting, and target shooting.\"\n\nHow many owners are we talking about? A 2026 National Firearms Survey by Georgetown researcher William English puts it at about 22 million American adults. That is a huge slice of the people who work, pay taxes and follow the law.\n\nNow the other side. Connecticut told the court: \"From fourteenth-century England to twenty-first century America, governments have restricted weapons because of their unusually dangerous properties.\" Cook County State's Attorney Eileen O'Neill Burke told CNN: \"The basic function of government is to keep its citizenry safe, and these guns are so incredibly dangerous in a densely populated area like Chicago.\" Families of Sandy Hook victims have urged the justices to keep Connecticut's law.\n\nThen came a twist. The lead challenger in the Cook County case asked to leave, and the court dismissed him on Nov. 23. Cook County then asked the court to throw out its case as moot. On Nov. 24 the court put that request off until after the argument. Connecticut's case remains either way.\n\nAlmost a dozen states and Washington, D.C. have similar bans, and the federal ban expired in 2004. In July the full 3rd Circuit struck down New Jersey's ban. The courts in the Connecticut and Cook County cases left their bans in place. That is a split the justices must settle.\n\nThe test is the court's 2022 Bruen decision, which says gun laws must be \"consistent with the Nation's historical tradition of firearm regulation.\" The New York Post notes that Justices Thomas, Alito and Kavanaugh have dissented before, either when the court declined to take up these challenges or from appeals court rulings that upheld bans.\n\nEither the Second Amendment protects the rifle that millions of Americans already own, or it depends on your zip code.",
+      "first": "The facts: Argument is set for Dec. 2, 2026, at 10 a.m. ET, one hour total, in Khaya v. Cook County (No. 25-238) and Grant v. Higgins (No. 25-566). The Solicitor General's brief supports the challengers. Lead petitioner Cutberto Viramontes was dismissed Nov. 23, and the court deferred Cook County's mootness request on Nov. 24. The 22 million figure is a survey estimate. The Connecticut and Cook County bans were upheld by the 2nd and 7th Circuits.\n\nSources: Supreme Court docket and December argument calendar; Brief for the United States, September 2026; Brief for the Connecticut respondents; SCOTUSblog; New York Post and Newsmax, Nov. 27, 2026.",
+      "ai": false,
+      "delay": 5,
+      "image": "images/break-the-spin/2026-11-28/bts-20261128d-01.jpg",
+      "draft_key": "ar15",
+      "length": "ARTICLE"
+    },
+    {
+      "id": "bts-20261128d-02",
+      "kind": "tobi",
+      "template": "Facebook black-background text post; 1080x1080 charcoal fallback image if needed",
+      "theme": "Mamdani gave five City Hall staffers a combined $95,000 in raises the day he warned of a $12 billion deficit, per NY Post",
+      "quote": "🚨 Mamdani Gave Five City Hall Staffers a Combined $95,000 in Raises the Same Day He Warned of a $12 Billion Deficit, NY Post Reports.",
+      "alt": "Photo-style graphic of white bold text centered on a dark charcoal background, with a red siren emoji above the words: Mamdani Gave Five City Hall Staffers a Combined $95,000 in Raises the Same Day He Warned of a $12 Billion Deficit, NY Post Reports.",
+      "caption": "🚨 Mamdani Gave Five City Hall Staffers a Combined $95,000 in Raises the Same Day He Warned of a $12 Billion Deficit, NY Post Reports.",
+      "first": "",
+      "ai": false,
+      "delay": 5,
+      "image": "images/break-the-spin/2026-11-28/bts-20261128d-02.jpg",
+      "draft_key": "mamdani-text",
+      "length": "TEXT"
+    }
+  ]
+}
