@@ -1,0 +1,22 @@
+{
+ "DBTYPE": null,
+ "BOOKING": "26037869",
+ "DBTYPE2": "000",
+ "DBTYPE3": "000",
+ "NAME": "DEOLIS, JEAN  ",
+ "RACE": "BLACK",
+ "GENDER": "MALE",
+ "BIRTH": "57",
+ "CELL": "BRCIA09",
+ "DATEBOOKED": "11/20/2026",
+ "TIMEBOOKED": "06:42PM",
+ "HOLDS": "3",
+ "SSN": "",
+ "STREET": "TRANSIENT",
+ "APTNUM": "",
+ "CITY": "",
+ "STATE": "",
+ "ZIPCODE": "",
+ "IMAGE": "(omitted)",
+ "HasImmigrationHold": false
+}

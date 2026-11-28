@@ -1,0 +1,22 @@
+{
+ "DBTYPE": null,
+ "BOOKING": "26037871",
+ "DBTYPE2": "000",
+ "DBTYPE3": "000",
+ "NAME": "SANTIZ, GELACIO  ",
+ "RACE": "WHITE",
+ "GENDER": "MALE",
+ "BIRTH": "36",
+ "CELL": "BRCIA09",
+ "DATEBOOKED": "11/20/2026",
+ "TIMEBOOKED": "06:50PM",
+ "HOLDS": "3",
+ "SSN": "",
+ "STREET": "1616 S DEAN RD",
+ "APTNUM": "",
+ "CITY": "ORLANDO",
+ "STATE": "FL",
+ "ZIPCODE": "32825         ",
+ "IMAGE": "(omitted)",
+ "HasImmigrationHold": false
+}

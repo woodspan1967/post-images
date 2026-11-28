@@ -1,0 +1,22 @@
+{
+ "DBTYPE": null,
+ "BOOKING": "26037875",
+ "DBTYPE2": "000",
+ "DBTYPE3": "000",
+ "NAME": "SANTIS DIAZ, LORENZO  ",
+ "RACE": "WHITE",
+ "GENDER": "MALE",
+ "BIRTH": "26",
+ "CELL": "BRCIA09",
+ "DATEBOOKED": "11/20/2026",
+ "TIMEBOOKED": "07:09PM",
+ "HOLDS": "3",
+ "SSN": "",
+ "STREET": "1616 SOUTH DEAN ROAD",
+ "APTNUM": "",
+ "CITY": "ORLANDO",
+ "STATE": "FL",
+ "ZIPCODE": "32825         ",
+ "IMAGE": "(omitted)",
+ "HasImmigrationHold": false
+}
