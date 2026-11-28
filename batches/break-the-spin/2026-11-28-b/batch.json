@@ -1,0 +1,23 @@
+{
+  "title": "Break The Spin · Nov 28-B (Kennedy shutdown pay rule)",
+  "bucket": "Break The Spin",
+  "story_bucket": "",
+  "subtitle": "1 post, real official Senate portrait (Daniel Rios, public domain). Approved by Scott for top of queue.",
+  "posts": [
+    {
+      "id": "bts-20261128b-01",
+      "kind": "image",
+      "template": "t1_lowerthird scene-mode visible, no circle inset",
+      "theme": "Senate passed Sen. John Kennedy's S.Res. 526 to withhold senators' pay during government shutdowns",
+      "quote": "The Senate Passed Kennedy's Rule To Withhold Senators' Pay During Shutdowns.",
+      "alt": "Official portrait photo of U.S. Sen. John Kennedy of Louisiana in a dark suit and blue striped tie, standing between the American flag and the Senate flag. Headline text at the bottom: The Senate Passed Kennedy's Rule To Withhold Senators' Pay During Shutdowns. Break The Spin logo top left. Photo credit: Daniel Rios, U.S. Senate.",
+      "caption": "Sorry but this one is actually true. Sen. John Kennedy of Louisiana got the Senate to stop paying itself during a government shutdown.\n\nIt is not a bill. It is a Senate rule, S.Res. 526, passed on May 14 by voice vote after cloture cleared 99 to 0. It did not go to the House and it does not cover House members.\n\nSenators do not lose the money. The Secretary of the Senate holds their paychecks and releases them after the government reopens. Federal workers have been getting that same back pay, while Congress collected on time.\n\nKennedy said it on the floor. \"We ought to hide our heads in a bag. It's got to stop.\"\n\nThe rule took effect after the November election. Funding runs out December 11. If they shut it down again, senators miss a paycheck too.",
+      "first": "The facts: Sen. John Kennedy (R-La.) sponsored S.Res. 526, agreed to by the Senate by voice vote on May 14, 2026, after a 99-0 cloture vote on May 13. Sen. Pete Ricketts did not vote on cloture. Pay is held during a lapse in appropriations and released after the shutdown ends. The rule covers senators only and took effect the day after the November 3, 2026, election. Current funding under P.L. 119-103 runs through December 11, 2026.\n\nSources: Congress.gov, S.Res. 526; U.S. Senate roll call 119 and May 14, 2026, floor activity; NBC News and Fox News, May 14, 2026.",
+      "ai": false,
+      "delay": 5,
+      "image": "images/break-the-spin/2026-11-28/bts-20261128b-01.jpg",
+      "draft_key": "kennedy",
+      "length": "MEDIUM"
+    }
+  ]
+}
