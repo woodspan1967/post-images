@@ -1,0 +1,23 @@
+{
+  "title": "Break The Spin · Monday Nov 30 Wilson image (1 post)",
+  "bucket": "Break The Spin",
+  "story_bucket": "",
+  "subtitle": "1 image post, approved by Scott: Seattle Mayor Katie Wilson SUV blocked after anti-ICE rally. v2 AI scene + real Wilson inset, AI label ON. Not the rejected v1 portrait.",
+  "posts": [
+    {
+      "id": "bts-20261130w-01",
+      "kind": "image",
+      "template": "custom scene poster, t1 typography, AI SUV/crowd + real Wilson circle inset",
+      "theme": "Seattle Mayor Katie Wilson SUV blocked by Super Familia after anti-ICE rally; 2020 50% police-cut record",
+      "quote": "Seattle Mayor Backed Cutting Police 50%. Deputies Had To Free Her SUV From An Anti-ICE Mob.",
+      "length": "MEDIUM",
+      "ai": true,
+      "delay": 5,
+      "alt": "Photo-style AI image of a dark SUV boxed in by a protest crowd on a wet parking lot, with deputies at the sides, under a gray Pacific Northwest sky. Circle inset at top right: a real campaign photo of Seattle Mayor Katie Wilson in a dark blazer. Headline text at the bottom: Seattle Mayor Backed Cutting Police 50%. Deputies Had To Free Her SUV From An Anti-ICE Mob. Break The Spin logo top left. Credit: AI-generated scene; inset photo Wilson for Seattle Campaign, CC BY-SA 4.0.",
+      "caption": "Seattle Mayor Katie Wilson went to an anti-ICE rally in SeaTac on Nov. 24 and spoke against ICE. Then a group called Super Familia boxed her SUV in, front and back, and would not let her leave.\n\nKing County sheriff's deputies had to physically remove the protesters so she could drive out. Signs in the crowd called her \"Shady Katie.\"\n\nHer spokesperson, Ansel Herz, said the group \"did not constructively engage and instead responded with verbal abuse.\"\n\nIn 2020, before she was mayor, Wilson joined a coalition pushing to cut Seattle's police budget by as much as 50%. She now says \"defund the police\" is \"not a helpful frame.\"\n\nThe mayor who once backed a 50% police cut still needed deputies to clear a path through an anti-ICE crowd.",
+      "first": "The facts: This was at Angle Lake Park in SeaTac after the rally. The King County Sheriff's Office said protesters blocked the front, officers arranged a reverse, and protesters then tried to block the rear. Deputies physically removed them. The sheriff's office reported no arrests, no reportable use of force, and no damage. Deputies were already on scene. Nobody has reported that Wilson called them. The 50% cut was a 2020 coalition proposal, not a policy she enacted as mayor.\n\nImage: AI illustration of the scene; inset photo Wilson for Seattle Campaign, CC BY-SA 4.0.\n\nSources: FOX 13 Seattle, Nov. 24, 2026; MyNorthwest and KIRO Newsradio, Nov. 24, 2026; Seattle Times, Oct. 5, 2025; Axios Seattle, Nov. 14, 2025.",
+      "image": "images/break-the-spin/2026-11-30/bts-20261130w-01.jpg",
+      "draft_key": "bts-20261130w-01"
+    }
+  ]
+}
