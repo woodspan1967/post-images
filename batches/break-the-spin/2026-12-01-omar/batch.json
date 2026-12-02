@@ -1,0 +1,25 @@
+{
+  "title": "Break The Spin · Wed Dec 2 Omar / Comer image (1 post)",
+  "bucket": "timed, no bucket",
+  "story_bucket": "",
+  "subtitle": "1 image post, approved by Scott for Wed Dec 2, 7:00 AM America/Chicago. Tony Webster Omar photo with Scott's Magnific AI-edited Comer inset. AI label ON. Timed, no bucket.",
+  "posts": [
+    {
+      "id": "bts-20261201o-01",
+      "kind": "image",
+      "draft_key": "omar",
+      "template": "custom full-bleed + circle inset, Anton headline",
+      "theme": "Comer predicts an Ilhan Omar indictment; feds searched her home; no charge has been announced",
+      "quote": "Omar's Got Big Trouble. Feds Searched Her Home. Comer Says An Indictment's Next.",
+      "length": "MEDIUM",
+      "ai": true,
+      "delay": 5,
+      "alt": "Photo of Rep. Ilhan Omar speaking at an outdoor podium into a microphone, wearing an orange headwrap and a brown jacket, with a circle inset of an AI-edited image of House Oversight Chairman James Comer speaking. Headline: Omar's Got Big Trouble. Feds Searched Her Home. Comer Says An Indictment's Next. Photo: Tony Webster (CC BY 2.0); inset: AI-edited image.",
+      "caption": "House Oversight Chairman James Comer says an indictment is coming for Rep. Ilhan Omar.\n\n\"I think an indictment's coming,\" Comer told Newsmax last week. \"They've got her on two fronts: first of all, the immigration fraud.\" He added, \"The other is the welfare fraud.\"\n\nOmar told Fox News Digital: \"I don't like to respond to whatever that man has to say.\" She said the government has given her no updates.\n\nNo indictment has been returned. That is Comer's prediction, not a charge.\n\nFederal agents did search her Washington home on Oct. 12. A judge unsealed 169 pages of redacted warrant records. Prosecutors wrote they were \"in the throes of a preindictment investigation.\" Omar has denied wrongdoing and called the probe \"an attempt to target political enemies and weaponize federal law enforcement.\"",
+      "first": "The facts: Comer spoke on Newsmax's Finnerty program on Nov. 25, 2026. Omar spoke to Fox News Digital on Dec. 1, 2026. Chief Judge James Boasberg unsealed 169 pages of redacted records on Nov. 23, 2026, and kept the affidavit sealed. The file refers to alleged offenses \"between 1980 to the present\" and a government claim that she \"has committed [redacted] crimes over decades.\" Associated Press, Reuters, and CBS News reported the probe centers on possible immigration-paperwork fraud, with grand jury subpoenas to relatives. No charges have been announced. Welfare fraud is Comer's description.\n\nSources: Fox News Digital, Dec. 1, 2026. Newsmax, Nov. 25, 2026. New York Post. Associated Press. Reuters. CBS News. District Court records, Nov. 23, 2026.",
+      "image": "images/break-the-spin/2026-12-01-omar/bts-20261201o-01.jpg",
+      "time": "12/02/2026 07:00",
+      "bucket": "Break The Spin"
+    }
+  ]
+}
