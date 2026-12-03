@@ -1,0 +1,21 @@
+{
+  "title": "Break The Spin 2026-12-03 Hasan article update (1 post)",
+  "bucket": "BTS-Article in caption",
+  "note": "Scott approved the no-circle Hasan rewrite for the BTS-Article in caption bucket. Upload as a bucket post with no posting time. Real U.S. Army photo, AI label OFF. Rechecked SCOTUS docket 26A785 at 7:27 a.m. Central Dec. 3: application still pending, no ruling.",
+  "posts": [
+    {
+      "id": "bts-20261203-01",
+      "kind": "image",
+      "draft_key": "hasan",
+      "bucket": "BTS-Article in caption",
+      "ai": false,
+      "quote": "Firing Squad Back On For Dec. 5. The Fort Hood Shooter Just Asked The Supreme Court To Stop It.",
+      "caption": "Thirteen people dead. Thirty-one wounded. Seventeen years of appeals. A judge stopped the Fort Hood shooter's firing squad three days before it was set to go. An appeals court just put it back on.\n\nNidal Hasan is the former Army major and psychiatrist who opened fire inside a crowded processing center at Fort Hood, Texas, on Nov. 5, 2009. At his 2013 court-martial, he told the panel: \"The evidence will clearly show I am the shooter.\"\n\nHe was convicted and sentenced to death. The military appeals courts upheld it. The Supreme Court declined to hear it. President Trump approved the sentence Oct. 2. The Army set the execution for Dec. 3. It would have been the first U.S. military execution since 1961.\n\nThen U.S. District Judge Anthony Mattivi in Kansas stayed it Nov. 30 so Hasan could file a habeas petition.\n\nNow the twist. On Dec. 2, a three-judge panel of the 10th Circuit vacated that stay. The unsigned order said the district court \"committed legal error and thus abused its discretion.\" It said Hasan \"has not made a strong showing that he is likely to succeed on the merits of his two intended claims.\"\n\nOne of those claims was that he should have been allowed to argue the soldiers \"posed an imminent threat to Taliban members.\" The court called that claim \"patently frivolous.\" It wrote that Hasan \"shot many of them in the back as they fled the carnage.\"\n\nThe other claim said President Trump and Secretary of War Pete Hegseth exercised \"unlawful command influence\" and were motivated by animus. The court said the orders were \"facially neutral and do not reflect unconstitutional animus.\" It also wrote, \"He admitted guilt.\"\n\nHours later, Acting Army Secretary Adam Telle reset the firing squad for Dec. 5 at 1 p.m. Central, at Fort Hood, \"to allow for survivor and family witness travel.\"\n\nThat same night, Hasan asked the Supreme Court for more time. His lawyers filed an emergency application with Justice Neil Gorsuch, asking the Court to put the stay back in place. As of Dec. 3, the official docket showed no ruling.\n\nSeventeen years. Thirteen families. The man who told a military jury \"I am the shooter\" is out of delays in the lower courts. The firing squad is set. The only thing left is the Supreme Court.",
+      "first": "The facts: The 10th Circuit vacated the stay Dec. 2 in Hasan v. Sergent, No. 26-3250, in an unsigned order by Chief Judge Holmes and Judges Tymkovich and McHugh. Acting Army Secretary Adam Telle then set the execution for Dec. 5, 2026, at 1 p.m. Central at Fort Hood. Hasan filed Supreme Court application 26A785 that night, submitted to Justice Gorsuch. The official docket showed no order as of Dec. 3. Judge Mattivi's Nov. 30 stay had set a June 1, 2027, habeas deadline.\n\nSources: 10th Circuit order in Hasan v. Sergent; U.S. Supreme Court docket 26A785; Acting Army Secretary Adam Telle; Associated Press; CBS News; NBC News; ABC News.",
+      "alt": "Official portrait photo of Nidal Hasan in U.S. Army camouflage uniform with major's rank, 2009. Headline text: Firing Squad Back On For Dec. 5. The Fort Hood Shooter Just Asked The Supreme Court To Stop It. Break The Spin logo on the divider. Photo credit: U.S. Army.",
+      "delay": 5,
+      "length": "ARTICLE",
+      "image": "images/break-the-spin/2026-12-03-hasan/bts-20261203-01.jpg"
+    }
+  ]
+}
