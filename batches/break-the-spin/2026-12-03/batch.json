@@ -1,0 +1,77 @@
+{
+  "title": "Break The Spin 2026-12-03 afternoon batch (5 posts, 10:30 headlines)",
+  "bucket": "mixed",
+  "note": "Scott approved (t121u) the 10:30 AM CT headline round: 4 image posts to Break The Spin bucket and 1 article to BTS-Article in caption. Upload as bucket posts with no posting time, Top of Queue. Real photos, AI label OFF. Joe Louis and Tesla text excluded. Hasan update earlier today is bts-20261203-01.",
+  "posts": [
+    {
+      "id": "bts-20261203-02",
+      "kind": "image",
+      "draft_key": "omar",
+      "bucket": "Break The Spin",
+      "ai": false,
+      "quote": "Omar Laughed. Then She Wouldn't Call Buffett An American Icon.",
+      "caption": "Omar laughed. Warren Buffett had been dead one day. TMZ asked if he was an American icon.\n\n\"I think we use that word lightly as Americans,\" she said. \"I don't know if I would consider him an icon.\"\n\nHe gave away about $75 billion. She doesn't know.",
+      "first": "The facts: Buffett died Dec. 1 at 96. Omar spoke to TMZ on Dec. 2 and also said \"success should inspire people.\"\n\nSources: TMZ video; Fox News; Mediaite; Hindustan Times.",
+      "alt": "Official portrait photo of Rep. Ilhan Omar in a navy blazer and patterned scarf in front of an American flag, with a small circle photo of Warren Buffett in the upper right corner. Headline text: Omar Laughed. Then She Wouldn't Call Buffett An American Icon. Break The Spin logo on the divider above the headline. Photo credits: U.S. House (Omar); U.S. International Trade Administration (Buffett).",
+      "delay": 8,
+      "length": "SHORT",
+      "image": "images/break-the-spin/2026-12-03/bts-20261203-02.jpg"
+    },
+    {
+      "id": "bts-20261203-03",
+      "kind": "image",
+      "draft_key": "nvidia",
+      "bucket": "Break The Spin",
+      "ai": false,
+      "quote": "Chips Are Being Smuggled. Huang Admitted It Under Oath. He Says Nvidia Didn't Do It.",
+      "caption": "Jensen Huang said it under oath, to the United States Senate.\n\n\"Regretfully, I do believe that computers are being smuggled with our chips in it.\"\n\nChairman Tim Scott had just asked whether chip smuggling is taking place. Huang said the supply chain is \"very complicated,\" and the leakages are \"somewhere down the road, from our customer's, customer's, customer.\" Sen. Mike Crapo asked if Nvidia chips are in China illegally now. Huang said yes, and that there have been examples.\n\nHe still says Nvidia itself did not sell restricted chips to any customer it believed was diverting them to China. He still says he did not believe Megaspeed was diverting them. Sen. Elizabeth Warren accused him of lying to the public about chips being siphoned off to China. Huang said he believes he answered truthfully.\n\nOn Alice Huang, the woman U.S. intelligence reportedly suspects of spying for China, he said he never gave her sensitive information and never believed she was a spy. Nobody has been charged.",
+      "first": "The facts: Huang testified Dec. 3 before the Senate Banking Committee. The Justice Department has reached no conclusions on whether Alice Huang is a spy, and China denies it. The Dec. 2 claim that she asked him for a job is still only Rep. Gregory Meeks's account of closed-door testimony. Huang did not address that claim in the public hearing as of mid-morning.\n\nSources: BBC live coverage of the hearing; Deutsche Welle; Huang's written Senate statement; CNBC; CBS News.",
+      "alt": "Photo of Nvidia CEO Jensen Huang from the shoulders up, wearing glasses and a black leather jacket, gray hair, looking to the side. Headline text: Chips Are Being Smuggled. Huang Admitted It Under Oath. He Says Nvidia Didn't Do It. Break The Spin logo on the divider above the headline. Photo credit: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons.",
+      "delay": 13,
+      "length": "MEDIUM",
+      "image": "images/break-the-spin/2026-12-03/bts-20261203-03.jpg"
+    },
+    {
+      "id": "bts-20261203-04",
+      "kind": "image",
+      "draft_key": "tree",
+      "bucket": "Break The Spin",
+      "ai": false,
+      "quote": "Don't Really Believe In Christmas. Johnson Said That As Protesters Shouted Over The Tree.",
+      "caption": "\"To all of you that are here to celebrate the Christmas spirit, I apologize on behalf of these folks who don't really believe in that, I guess.\"\n\nThat was Speaker Mike Johnson, at the Capitol Christmas tree lighting, after anti-war protesters booed and chanted about the war in Iran. Police escorted several of them out.\n\nThe tree is a 76-foot Engelmann spruce from Idaho. Fourth grader Grace Benson of Salmon, Idaho, won a statewide essay contest to light it. Her essay was about protecting healthy forests and clean water. A pool report says a protester shouted as she began to speak, though it was unclear what was said.\n\nJohnson later wrote on X that a group of \"leftist protestors\" tried to disrupt the ceremony. \"What a shame these folks couldn't set aside one night to respect their fellow citizens and a great American tradition,\" he wrote.\n\nOne night. A tree from Idaho. A fourth grader with an essay about clean water.",
+      "first": "The facts: The tree was lit at 5:41 p.m. Eastern on Dec. 2. The number of protesters is unknown. HuffPost says the heckling of Grace Benson cannot be heard in video clips, and the pool report says it was unclear what was shouted. The photo is the 2025 tree.\n\nSources: Fox News pool report; Newsweek; Mediaite; The Hill; HuffPost; Speaker Johnson's post on X.",
+      "alt": "Photo of the U.S. Capitol Christmas tree, a tall decorated evergreen beside the Capitol dome under a blue sky, with a small circle photo of Speaker Mike Johnson in a suit and glasses in the upper right corner. Headline text: Don't Really Believe In Christmas. Johnson Said That As Protesters Shouted Over The Tree. Break The Spin logo on the divider above the headline. Photo credits: Dclemens1971, CC BY 4.0 (2025 tree, file photo); U.S. House (Johnson).",
+      "delay": 6,
+      "length": "MEDIUM",
+      "image": "images/break-the-spin/2026-12-03/bts-20261203-04.jpg"
+    },
+    {
+      "id": "bts-20261203-05",
+      "kind": "image",
+      "draft_key": "gas",
+      "bucket": "Break The Spin",
+      "ai": false,
+      "quote": "15 Cents. That's What New Jersey Saves On A Fill-Up After A 4.2-Cent Hike.",
+      "caption": "Fifteen cents. That's what New Jersey saves on a 15-gallon fill-up after a 1-cent gas tax cut the Sherrill administration announced, a year after a 4.2-cent hike.\n\nAssemblyman Chris DePhillips: \"Let's lower the sales tax and give people back hundreds of dollars instead of asking them to celebrate pennies.\"",
+      "first": "The facts: It drops from 49.1 to 48.1 cents a gallon on Jan. 1. A state formula set the cut, not the governor.\n\nSources: New Jersey Treasury; New Jersey Globe.",
+      "alt": "Official portrait photo of New Jersey Gov. Mikie Sherrill, smiling, in a dark blazer and blue top in front of an American flag. Headline text: 15 Cents. That's What New Jersey Saves On A Fill-Up After A 4.2-Cent Hike. Break The Spin logo on the divider above the headline. Photo credit: U.S. House (official portrait, public domain).",
+      "delay": 11,
+      "length": "SHORT",
+      "image": "images/break-the-spin/2026-12-03/bts-20261203-05.jpg"
+    },
+    {
+      "id": "bts-20261203-06",
+      "kind": "image",
+      "draft_key": "sotomayor",
+      "bucket": "BTS-Article in caption",
+      "ai": false,
+      "quote": "Pulverized In Seconds. That's How Sotomayor Described What An AR-15 Can Do.",
+      "caption": "The Supreme Court heard the AR-15 ban cases on Dec. 2. Two justices asked two very different questions.\n\nThe cases are Khaya v. Cook County and Grant v. Higgins, challenges to bans in Cook County, Illinois, and the state of Connecticut. Peter Patterson argued for the gun owners. Solicitor General D. John Sauer backed him for the Trump administration. Former Solicitor General Elizabeth Prelogar defended the bans.\n\nJustice Sonia Sotomayor came out swinging. \"An AR-15 is capable of killing a lot of people,\" she told Patterson. \"We already have proof of that. In seconds, double-digit number of people can be pulverized.\" She said a legislature should be able to decide that kind of weapon is too dangerous to carry.\n\nJustice Brett Kavanaugh came from the other direction. \"I think they're all dangerous if used by the wrong person for the wrong purposes,\" he said. \"All guns can be dangerous.\" He asked how relevant it is that \"about 40 states allow AR-15s,\" and whether \"those states\" are \"less safe.\"\n\nPrelogar called it \"federalism at work.\" She said it would be a \"really strange constitutional doctrine\" to say a state can't act because other states haven't.\n\nJustice Samuel Alito asked her for the standard magazine size of a Glock 19, the most common semiautomatic pistol. She guessed \"fewer than 10,\" then \"Six maybe.\" Alito told her, \"It's 15.\"\n\nJustice Neil Gorsuch told Sauer he takes the lethality point \"seriously,\" but noted people could once have said a rifle was \"unusually lethal compared to a musket.\" Chief Justice John Roberts told Patterson, \"Then common use doesn't seem to make much sense.\" Justice Amy Coney Barrett wondered whether states could \"regulate the heck out of\" the rifle even if they can't ban it.\n\nDo not count this as a win yet. AP, SCOTUSblog and NPR all say the court looked split, and SCOTUSblog says the outcome could come down to Barrett. Roberts and Barrett were tough on the gun owners' main argument too.\n\nThe pressure started early. On Nov. 30, Sen. Richard Blumenthal of Connecticut told the justices at a Hartford news conference: \"if you strike down this ban, there will be blood on your hands.\" He said the ruling would \"fuel and add evidence to the effort\" to add justices or impose staggered terms. Then he warned them: \"you better watch what you do.\"\n\nThe justices have not decided. If they strike the bans down, it could wipe out AR-15 bans across more than a dozen states and cities.",
+      "first": "The facts: The court heard Khaya v. Cook County (No. 25-238) and Grant v. Higgins (No. 25-566) on Dec. 2, 2026. Quotes come from the court's official transcript, which is marked subject to final review. Blumenthal spoke Nov. 30 in Hartford. The court appeared divided, per AP and SCOTUSblog. There is no decision yet.\n\nSources: U.S. Supreme Court oral argument transcript; SCOTUSblog; AP; NPR; Fox News; Mediaite; C-SPAN.",
+      "alt": "Official portrait photo of Supreme Court Justice Sonia Sotomayor in a black robe in front of wood-paneled walls, with a small circle photo of Justice Brett Kavanaugh in the upper right corner. Headline text: Pulverized In Seconds. That's How Sotomayor Described What An AR-15 Can Do. Break The Spin logo on the divider above the headline. Photo credits: Supreme Court of the United States (Sotomayor, Kavanaugh), public domain.",
+      "delay": 9,
+      "length": "ARTICLE",
+      "image": "images/break-the-spin/2026-12-03/bts-20261203-06.jpg"
+    }
+  ]
+}
