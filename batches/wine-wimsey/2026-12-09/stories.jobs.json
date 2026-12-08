@@ -1,0 +1,26 @@
+[
+  {
+    "row": 1,
+    "order": "s1",
+    "id": "ws-20261209-1",
+    "image": "ww-20261209-s1.jpg",
+    "caption_start": "The advent calendar is going great. I'm ",
+    "ai": true,
+    "ai_toggle": "ON",
+    "alt": "Cartoon of a woman with an auburn messy bun and glasses on her head eating a chocolate with a glass of red wine in her other hand, beside an advent calendar box with its little doors torn open and gold foil wrappers spilling onto the floor into a slipper. Speech bubble: I bought an advent calendar. It's December 9th and I'm on day 17. Self-control is for January.",
+    "alt_chars": 365,
+    "first": ""
+  },
+  {
+    "row": 2,
+    "order": "s2",
+    "id": "ws-20261209-2",
+    "image": "ww-20261209-s2.jpg",
+    "caption_start": "The mailbox is under a snowdrift and the",
+    "ai": true,
+    "ai_toggle": "ON",
+    "alt": "Cartoon of a woman with curly pink hair in a fluffy pink robe, mustard sweater, lilac pants and pink slippers, holding a glass of red wine and pointing out the kitchen window at a snow-covered mailbox and a car buried in snow. Speech bubble: It's 19 degrees outside. I've decided the mailbox can wait until spring. So can everyone else.",
+    "alt_chars": 336,
+    "first": ""
+  }
+]
