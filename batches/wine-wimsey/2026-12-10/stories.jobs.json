@@ -1,0 +1,26 @@
+[
+  {
+    "row": 1,
+    "order": "s1",
+    "id": "ws-20261210-1",
+    "image": "ww-20261210-s1.jpg",
+    "caption_start": "Vacuumed, dusted, wiped the counters, se",
+    "ai": true,
+    "ai_toggle": "ON",
+    "alt": "Cartoon of a woman with curly pink hair, a mustard sweater, lilac pants and pink slippers lounging in an armchair with her feet on an ottoman and a glass of red wine in a spotless living room, a vacuum cleaner still out beside her. Speech bubble: I cleaned the whole house for company. They canceled. I'm not wasting a clean house, so now I'm the company.",
+    "alt_chars": 355,
+    "first": ""
+  },
+  {
+    "row": 2,
+    "order": "s2",
+    "id": "ws-20261210-2",
+    "image": "ww-20261210-s2.jpg",
+    "caption_start": "The snowy cabin puzzle has taken over th",
+    "ai": true,
+    "ai_toggle": "ON",
+    "alt": "Cartoon of a woman with an auburn messy bun, glasses and a pencil in her hair, olive vest and striped shirt holding red wine at a dining table covered by a half-finished snowy cabin jigsaw puzzle, with an orange cat sitting on the puzzle box. Speech bubble: I started a 1,000-piece Christmas puzzle. The dining room table is gone until March. We eat standing up now.",
+    "alt_chars": 366,
+    "first": ""
+  }
+]
