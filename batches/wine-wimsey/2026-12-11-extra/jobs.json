@@ -1,0 +1,46 @@
+{
+ "feed": [
+  {
+   "row": 1,
+   "order": "09",
+   "id": "ww-20261211-09",
+   "search": "He put his coat on at six, then ",
+   "caption": "He put his coat on at six, then his hat,",
+   "caption_start": "He put his coat on at six, then his hat,",
+   "ai": true,
+   "ai_toggle": "ON",
+   "alt": "Cartoon of a woman with an auburn bun, pencil and glasses in her hair, olive vest and striped shirt, bent over a hall table digging through a dish of earrings beside a glass of red wine, while her husband in a brown fur-collar coat, scarf and knit hat waits by the front door, checking his watch and holding keys, melted snow by his boots. Speech bubble: My husband has been standing by the door in his coat for 40 minutes. I'm still looking for my other earring.",
+   "alt_chars": 463,
+   "first": "Found it in my coat pocket. He's going to hear it was under the bed.",
+   "delay": 16
+  },
+  {
+   "row": 2,
+   "order": "10",
+   "id": "ww-20261211-10",
+   "search": "I needed a lint roller for the b",
+   "caption": "I needed a lint roller for the black pan",
+   "caption_start": "I needed a lint roller for the black pan",
+   "ai": true,
+   "ai_toggle": "ON",
+   "alt": "Cartoon of a woman with curly pink hair, a mustard Fair Isle sweater, lilac pants and pink fuzzy slippers sitting at a kitchen table behind an open laptop, holding up a lint roller, with a glass of red wine beside the laptop and a stack of four cardboard shipping boxes on the counter. Speech bubble: The site said free shipping over $50. I only needed a $12 lint roller. Now I own $61 of things I didn't know I needed.",
+   "alt_chars": 419,
+   "first": "The lint roller arrived first, in its own box, on a different day. That's the part that stings.",
+   "delay": 5
+  },
+  {
+   "row": 3,
+   "order": "11",
+   "id": "ww-20261211-11",
+   "search": "The tree went up perfectly strai",
+   "caption": "The tree went up perfectly straight on S",
+   "caption_start": "The tree went up perfectly straight on S",
+   "ai": true,
+   "ai_toggle": "ON",
+   "alt": "Cartoon of a woman with an auburn messy bun and glasses on her head, olive quilted vest and striped shirt, holding up a phone in one hand and a glass of red wine in the other, side-eyeing a tall decorated Christmas tree that leans to one side, propped on two hardcover books under its stand, in a wood-paneled living room with a plaid armchair. Speech bubble: I took 40 pictures of our Christmas tree to get one good one. It's leaning in all 40. That's just the tree.",
+   "alt_chars": 467,
+   "first": "The photo I'm posting this year was taken from the left, on a chair, with one eye closed.",
+   "delay": 28
+  }
+ ]
+}
