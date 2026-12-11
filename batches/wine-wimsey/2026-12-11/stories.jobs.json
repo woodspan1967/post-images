@@ -1,0 +1,26 @@
+[
+  {
+    "row": 1,
+    "order": "s1",
+    "id": "ws-20261211-1",
+    "image": "ww-20261211-s1.jpg",
+    "caption_start": "Coat, scarf, hat, mittens, boots. Opened",
+    "ai": true,
+    "ai_toggle": "ON",
+    "alt": "Cartoon hallway: a woman with an auburn bun, glasses on her hat and a pencil in her hair, bundled in a puffy olive coat, scarf, knit hat and mittens holds red wine by an open front door with snow blowing in. Speech bubble: It took me 20 minutes to get dressed for the cold and 30 seconds to decide I'm not going.",
+    "alt_chars": 312,
+    "first": ""
+  },
+  {
+    "row": 2,
+    "order": "s2",
+    "id": "ws-20261211-2",
+    "image": "ww-20261211-s2.jpg",
+    "caption_start": "214 messages about who's bringing the ha",
+    "ai": true,
+    "ai_toggle": "ON",
+    "alt": "Cartoon kitchen: a woman with curly pink hair and a mustard patterned sweater leans back holding red wine, ignoring a glowing phone on the table, next to a wine bottle wearing a tiny Santa hat. Speech bubble: My family group text has 214 unread messages about Christmas dinner. I'm just going to show up with wine.",
+    "alt_chars": 314,
+    "first": ""
+  }
+]
