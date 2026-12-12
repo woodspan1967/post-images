@@ -1,0 +1,26 @@
+[
+  {
+    "row": 1,
+    "order": "s1",
+    "id": "ws-20261212-1",
+    "image": "ww-20261212-s1.jpg",
+    "caption_start": "The tree is up, the garland is hanging o",
+    "ai": true,
+    "ai_toggle": "ON",
+    "alt": "Cartoon living room decorated for Christmas: a woman with an auburn messy bun, a pencil and glasses in her hair, olive vest and striped shirt holds red wine with a tight smile; behind her a lit tree, a garland drooping off the mantel and an abandoned step stool. Speech bubble: My holiday spirit lasted until December 3rd. Everything since then has been wine and pretending.",
+    "alt_chars": 374,
+    "first": ""
+  },
+  {
+    "row": 2,
+    "order": "s2",
+    "id": "ws-20261212-2",
+    "image": "ww-20261212-s2.jpg",
+    "caption_start": "Saturday plans: this chair, this blanket",
+    "ai": true,
+    "ai_toggle": "ON",
+    "alt": "Cartoon living room: a woman with curly pink hair, a mustard Fair Isle sweater, lilac pants and pink slippers lounges in a purple armchair with her feet up under a knit blanket, holding red wine with a smug smile; a beige bra hangs over the lampshade beside her. Speech bubble: It's Saturday. I have no plans, no bra on and no intention of changing either one.",
+    "alt_chars": 360,
+    "first": ""
+  }
+]
