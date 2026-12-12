@@ -1,0 +1,26 @@
+[
+  {
+    "row": 1,
+    "order": "s1",
+    "id": "ws-20261213-1",
+    "image": "ww-20261213-s1.jpg",
+    "caption_start": "Sunday plan: a big pot of soup on the st",
+    "ai": true,
+    "ai_toggle": "ON",
+    "alt": "Cartoon kitchen: a woman with curly pink hair, mustard Fair Isle sweater, lilac pants and pink slippers stirs a pot of soup on the stove with a wooden spoon while holding red wine and smiling smugly; a phone lies face down on the counter and a fruit bowl sits on the back counter. Speech bubble: Sunday plan: soup on the stove, wine in the glass, and ignoring every text that starts with 'quick question.'",
+    "alt_chars": 405,
+    "first": ""
+  },
+  {
+    "row": 2,
+    "order": "s2",
+    "id": "ws-20261213-2",
+    "image": "ww-20261213-s2.jpg",
+    "caption_start": "Made the list, checked it twice, drove t",
+    "ai": true,
+    "ai_toggle": "ON",
+    "alt": "Cartoon kitchen: a woman with an auburn messy bun, pencil and glasses in her hair, in a red puffy coat and plaid scarf over an olive vest, holds red wine and side-eyes a shopping list lying on the counter beside a pen, with a grocery bag of bread and celery and a sleeping tabby cat next to it. Speech bubble: I made a Christmas shopping list and checked it twice. Then I left it on the kitchen counter.",
+    "alt_chars": 403,
+    "first": ""
+  }
+]
