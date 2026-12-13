@@ -1,0 +1,28 @@
+[
+  {
+    "row": 1,
+    "order": "s1",
+    "id": "ws-20261214-1",
+    "image": "ww-20261214-s1.jpg",
+    "caption_start": "Monday goals, revised: one email answere",
+    "ai": true,
+    "ai_toggle": "ON",
+    "alt": "Cartoon kitchen: a woman with an auburn messy bun, pencil and glasses in her hair, olive vest and striped shirt sits at a table with a laptop and a glass of red wine, smirking, a sock stuck to her shoulder and an overflowing basket of unfolded laundry beside her. Speech bubble: Monday goals: answer one email, fold one load of laundry and call it a full day. Spoiler: I did not fold the laundry.",
+    "alt_chars": 396,
+    "first_comment": null,
+    "first_comment_delay": null
+  },
+  {
+    "row": 2,
+    "order": "s2",
+    "id": "ws-20261214-2",
+    "image": "ww-20261214-s2.jpg",
+    "caption_start": "Somebody gave me a fruitcake today. I sm",
+    "ai": true,
+    "ai_toggle": "ON",
+    "alt": "Cartoon kitchen: a woman with curly pink hair, a mustard Fair Isle sweater, lilac pants and pink slippers holds red wine and a cellophane-wrapped fruitcake beside an open pantry with a row of wrapped fruitcakes on one shelf, while a small grey mouse walks away on the floor. Speech bubble: Somebody gave me a fruitcake. I smiled, said thank you and put it in the pantry with the others.",
+    "alt_chars": 386,
+    "first_comment": null,
+    "first_comment_delay": null
+  }
+]
