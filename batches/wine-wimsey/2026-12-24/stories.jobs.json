@@ -1,0 +1,26 @@
+[
+  {
+    "row": 1,
+    "order": "s1",
+    "id": "ws-20261224-1",
+    "image": "ww-20261224-s1.jpg",
+    "caption_start": "Christmas Eve plan: comfy sweater on, wi",
+    "ai": true,
+    "ai_toggle": "ON",
+    "alt": "Cartoon living room on Christmas Eve: a woman with an auburn bun, pencil and glasses on her head, in a red knit sweater and striped fuzzy socks relaxes in a green armchair with her feet on an ottoman holding red wine, a lit Christmas tree and a wreath behind her, a phone glowing in the chair pocket. Speech bubble: Christmas eve plan: put on the comfy sweater, pour the wine and let everyone else worry about the schedule.",
+    "alt_chars": 423,
+    "first": ""
+  },
+  {
+    "row": 2,
+    "order": "s2",
+    "id": "ws-20261224-2",
+    "image": "ww-20261224-s2.jpg",
+    "caption_start": "I put on real pants for Christmas Eve co",
+    "ai": true,
+    "ai_toggle": "ON",
+    "alt": "Cartoon entryway: a woman with curly pink hair, a mustard Fair Isle sweater and pink slippers holds red wine while pulling off her plaid pants, which are halfway down over plaid pajama pants, beside a front door with a wreath and a grey cat in a Santa hat sitting on the stairs. Speech bubble: I put on real pants for christmas eve company. they texted they're running late. the pants are coming back off.",
+    "alt_chars": 405,
+    "first": ""
+  }
+]
