@@ -1,0 +1,28 @@
+[
+  {
+    "row": 1,
+    "order": "s1",
+    "id": "ws-20261226-1",
+    "image": "ww-20261226-s1.jpg",
+    "caption_start": "The day after Christmas is for robes, a ",
+    "ai": true,
+    "ai_toggle": "ON",
+    "alt": "Cartoon living room: Hot Mess woman with auburn bun, pencil and glasses on her head, striped robe, sits in a green armchair holding red wine beside a lit Christmas tree, dog looking at cookies on the side table. Speech bubble: THE DAY AFTER CHRISTMAS IS FOR ROBES, A GLASS OF WINE AND NOT ANSWERING THE DOOR. I HAVE A PLAN AND I'M STICKING TO IT.",
+    "alt_chars": 346,
+    "first_comment": null,
+    "first_comment_delay": null
+  },
+  {
+    "row": 2,
+    "order": "s2",
+    "id": "ws-20261226-2",
+    "image": "ww-20261226-s2.jpg",
+    "caption_start": "I am not returning a single thing. The r",
+    "ai": true,
+    "ai_toggle": "ON",
+    "alt": "Cartoon living room: curly pink-haired woman in a mustard sweater and lilac pants holds up a mustard patterned sweater, glass of red wine on a side table, cat sitting in an open drawer full of crumpled receipts. Speech bubble: I AM NOT RETURNING A SINGLE THING. THE RECEIPTS CAN LIVE IN THE DRAWER. THE SWEATER IS STAYING WITH ME.",
+    "alt_chars": 330,
+    "first_comment": null,
+    "first_comment_delay": null
+  }
+]
