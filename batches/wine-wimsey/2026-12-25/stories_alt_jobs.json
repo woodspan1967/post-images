@@ -1,0 +1,28 @@
+[
+  {
+    "row": 1,
+    "order": "s1",
+    "id": "ws-20261225-1",
+    "image": "ww-20261225-s1.jpg",
+    "caption_start": "Christmas Day plan: pajamas until noon, ",
+    "ai": true,
+    "ai_toggle": "ON",
+    "alt": "Cartoon living room on Christmas Day: a woman with an auburn messy bun, pencil and glasses on her head, olive vest, striped shirt and plaid pajama pants lounges barefoot in a brown armchair holding a glass of red wine, reindeer slippers on the rug, a lit Christmas tree beside her. Speech bubble: Christmas day plan: pajamas until noon, leftovers for lunch and wine before anybody asks what's for dinner.",
+    "alt_chars": 404,
+    "first_comment": null,
+    "first_comment_delay": null
+  },
+  {
+    "row": 2,
+    "order": "s2",
+    "id": "ws-20261225-2",
+    "image": "ww-20261225-s2.jpg",
+    "caption_start": "The relatives finally left. I took off t",
+    "ai": true,
+    "ai_toggle": "ON",
+    "alt": "Cartoon living room: a woman with curly pink hair, a grey sweater, lilac pants and pink fuzzy slippers sits in a green armchair holding a glass of red wine, a mustard sweater draped over the chair arm, a lit Christmas tree and a pile of leftover scarves and a casserole dish on the floor by the door. Speech bubble: The relatives finally left. i took off the nice sweater, poured the wine and sat down in the quiet.",
+    "alt_chars": 415,
+    "first_comment": null,
+    "first_comment_delay": null
+  }
+]
