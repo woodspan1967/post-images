@@ -1,0 +1,26 @@
+[
+  {
+    "row": 1,
+    "order": "s1",
+    "id": "ws-20261227-1",
+    "image": "ww-20261227-s1.jpg",
+    "caption_start": "Sunday is for slippers, a slow breakfast",
+    "ai": true,
+    "ai_toggle": "ON",
+    "alt": "Cartoon kitchen: Hot Mess woman with auburn bun, pencil and glasses on her head, olive vest and striped shirt sits at the table in fuzzy slippers holding a glass of red wine, toast and eggs on a plate, sneakers tucked in an open lower cabinet. Speech bubble: SUNDAY IS FOR SLIPPERS, A SLOW BREAKFAST AND A GLASS OF WINE BEFORE ANYBODY SUGGESTS AN ERRAND.",
+    "alt_chars": 354,
+    "first": ""
+  },
+  {
+    "row": 2,
+    "order": "s2",
+    "id": "ws-20261227-2",
+    "image": "ww-20261227-s2.jpg",
+    "caption_start": "The house is quiet again and I'm keeping",
+    "ai": true,
+    "ai_toggle": "ON",
+    "alt": "Cartoon living room: curly pink-haired woman in a purple robe sits in a green armchair holding a glass of red wine; a gray tabby sleeps on the mat by the closed front door. Speech bubble: THE HOUSE IS QUIET AGAIN AND I'M KEEPING IT THAT WAY. ROBE ON, WINE POURED, NOBODY INVITED.",
+    "alt_chars": 279,
+    "first": ""
+  }
+]
